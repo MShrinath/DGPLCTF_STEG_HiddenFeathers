@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hummingbird - Beautiful Birds</title>
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('index') }}">Home</a></li>
+            <li><a href="{{ url_for('hummingbird') }}" class="active">Hummingbird</a></li>
+            <li><a href="{{ url_for('peacock') }}">Peacock</a></li>
+            <li><a href="{{ url_for('eagle') }}">Eagle</a></li>
+        </ul>
+    </nav>
+
+    <main class="bird-detail">
+        <h1>The Amazing Hummingbird</h1>
+        <img src="{{ url_for('static', filename='imgs/hummingbird.jpeg') }}" alt="Hummingbird">
+        
+        <section class="bird-info">
+            <h2>About Hummingbirds</h2>
+            <p>Hummingbirds are among the smallest of birds, with most species measuring between 3-5 inches in length. They are known for their ability to hover in mid-air by rapidly flapping their wings 12-80 times per second.</p>
+            
+            <h2>Interesting Facts</h2>
+            <ul>
+                <li>Can fly backwards</li>
+                <li>Heart beats up to 1,260 times per minute</li>
+                <li>Wings can beat up to 80 times per second</li>
+                <li>Smallest bird species in the world</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Beautiful Birds. All rights reserved.</p>
+        <!-- Do all the images reveal everything at first glance? -->
+    </footer>
+</body>
+</html>
